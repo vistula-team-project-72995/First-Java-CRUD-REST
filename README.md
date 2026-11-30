@@ -59,5 +59,5 @@ curl http://localhost:8080/api/info
 
 ## Pull Requests
 
-- Partner PR (Cihan → Umid repo): _LINK_HERE_
-- My PR (Umid → Cihan repo): _LINK_HERE_
+- Partner PR (Cihan → Umid repo): https://github.com/vistula-team-project-72995/First-Java-CRUD-REST/pull/1
+- My PR (Umid → Cihan repo): https://github.com/73454tughan/First-Java-CRUD-REST/pull/2
